@@ -49,6 +49,7 @@ const dom = {
 };
 
 // ===== Price calculation =====
+// The total depends only on ticket type and quantity.
 function calculateTotal(ticketType, quantity) {
   const unitPrice = TICKET_PRICES[ticketType];
   if (unitPrice === undefined || !Number.isInteger(quantity) || quantity < MIN_QUANTITY) {
